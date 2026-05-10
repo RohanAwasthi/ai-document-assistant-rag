@@ -1,0 +1,39 @@
+# Virtual Environment
+app/venv/
+
+# Environment Variables
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE Files
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Uploaded Documents
+documents/
+
+# Vector DB Files
+*.faiss
+*.pkl
+vector_store/
+
+# Logs
+*.log
+
+# Test Coverage
+.coverage
+htmlcov/
+
+# Build Files
+dist/
+build/
+*.egg-info/
